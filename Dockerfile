@@ -6,7 +6,7 @@ FROM golang:1.27.5 AS golang-builder
 RUN go install github.com/domsolutions/gopayloader@master
 RUN go install github.com/rs/dnstrace@latest
 
-FROM rust:1.100.1-trixie AS rust-builder
+FROM rust:1.101.0-trixie AS rust-builder
 
 WORKDIR /build
 
